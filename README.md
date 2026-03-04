@@ -1,16 +1,21 @@
-## Hi there 👋
+# Lintarix
 
-<!--
-**lintarix/lintarix** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI • DevOps • MLOps Engineering
 
-Here are some ideas to get you started:
+Lintarix builds reliable AI infrastructure, automation systems, and developer tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Focus Areas
+
+- AI systems engineering
+- DevOps and infrastructure automation
+- MLOps pipelines
+- cloud-native platforms
+- developer productivity tools
+
+## Mission
+
+Build robust, scalable, and reliable AI systems for real-world applications.
+
+## Contact
+
+hello@lintarix.com
