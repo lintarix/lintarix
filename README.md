@@ -1,5 +1,9 @@
 # Lintarix
-
+![AI](https://img.shields.io/badge/AI-Engineering-blue)
+![DevOps](https://img.shields.io/badge/DevOps-Automation-orange)
+![MLOps](https://img.shields.io/badge/MLOps-Pipelines-green)
+![Python](https://img.shields.io/badge/Python-Programming-yellow)
+![Docker](https://img.shields.io/badge/Docker-Containers-blue)
 AI • DevOps • MLOps Engineering
 
 Lintarix builds reliable AI infrastructure, automation systems, and developer tools.
